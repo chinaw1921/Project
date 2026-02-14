@@ -1,0 +1,21 @@
+def calculate_tax():
+    income = float(input("Enter your monthly income: "))
+    
+    if income <= 1000:
+        tax = income * 0.05
+    
+    elif income <= 3000:
+        tax = income * 0.10
+    
+    elif income <= 5000:
+        tax = income * 0.15
+    
+    else:
+        tax = income * 0.20
+    
+    net_income = income - tax
+    
+    print("Total tax owed:", tax)
+    print("Net income after tax:", net_income)
+
+calculate_tax()
